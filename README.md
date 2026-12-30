@@ -48,6 +48,16 @@ I'm a full-stack developer who likes turning messy workflows into products peopl
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="100%" valign="top">
+  <h3>🧠 Free AI Hub</h3>
+  <p><strong>Open source · local-first.</strong> A local chat and OpenAI-compatible gateway for legitimate free AI tiers: Ollama on this PC, Pollinations, OpenRouter free <code>:free</code> models and OrcaRouter free models. Paid models are refused in code, and API keys never reach the browser or the repository.</p>
+  <p><a href="https://github.com/Cikon-D/free-ai-hub"><strong>Explore Free AI Hub →</strong></a></p>
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🧱 Restored repositories
