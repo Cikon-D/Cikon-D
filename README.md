@@ -106,6 +106,20 @@ Originally published under my old **CikonD** account, now restored here with the
 
 ---
 
+## 💛 Support my work
+
+If **Agency OS Studio** or my open-source tools save you time, you can support development with a crypto donation.
+
+**USDT (Tether) · Tron network (TRC20) only**
+
+```text
+TEBxLpKrVfGeBhT8d3b4qtc1V9f4BqSPy1
+```
+
+> Only send USDT on the Tron (TRC20) network. Sending any other coin or using another network can result in permanent loss. Donations are voluntary and non-refundable.
+
+[Donation page](https://agency-os-mirror-2026.web.app/donate.html) · [Agency OS Studio](https://agency-os-mirror-2026.web.app/studio/)
+
 ## 🌐 Connect with me
 
 <p align="center">
